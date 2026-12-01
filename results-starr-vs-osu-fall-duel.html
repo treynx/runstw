@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>STARR vs OSU — Fall Duel Results | STRR</title>
+    <title>STARR vs OSU Fall Duel Results | STRR</title>
     <meta name="description" content="Final results and team scores from the STARR vs OSU Running Club Fall Duel '26 5K.">
     <link rel="icon" href="/favicon.ico" sizes="48x48">
     <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
@@ -12,11 +12,11 @@
     <link rel="canonical" href="https://runstw.com/results.html?race=starr-vs-osu-fall-duel-2026">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://runstw.com/results.html?race=starr-vs-osu-fall-duel-2026">
-    <meta property="og:title" content="STARR vs OSU — Fall Duel Results">
+    <meta property="og:title" content="STARR vs OSU Fall Duel Results">
     <meta property="og:description" content="Final results and team scores from the STARR vs OSU Running Club Fall Duel '26 5K.">
     <meta property="og:image" content="https://runstw.com/assets/starr-vs-osu-fall-duel.jpg">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="STARR vs OSU — Fall Duel Results">
+    <meta name="twitter:title" content="STARR vs OSU Fall Duel Results">
     <meta name="twitter:description" content="Final results and team scores from the STARR vs OSU Running Club Fall Duel '26 5K.">
     <meta name="twitter:image" content="https://runstw.com/assets/starr-vs-osu-fall-duel.jpg">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
@@ -356,7 +356,7 @@
         function renderSelector(races) {
             const list = document.getElementById('race-list');
             if (races.length === 0) {
-                list.innerHTML = '<li class="empty-state">No results posted yet — check back after race day.</li>';
+                list.innerHTML = '<li class="empty-state">No results posted yet. Check back after race day.</li>';
                 return;
             }
             list.innerHTML = races.map(r => `
@@ -394,7 +394,7 @@
                 }
 
                 document.title = `${race.name} ${race.year} Results | STRR`;
-                document.getElementById('race-name').textContent = `${race.name} — ${race.year}`;
+                document.getElementById('race-name').textContent = `${race.name} (${race.year})`;
                 document.getElementById('race-meta').textContent = formatDate(race.date);
                 initResultsTable(race);
             })
@@ -479,7 +479,7 @@
             function podiumHtml(results) {
                 if (!results.length) return '<li class="xc-empty">No results yet</li>';
                 return results.map((r) => `
-                    <li><span class="xc-place">#${r.place ?? '—'}</span> ${escapeHtml(r.name) || '—'} <span class="xc-time">${r.chip_time ?? '—'}</span></li>
+                    <li><span class="xc-place">#${r.place ?? '-'}</span> ${escapeHtml(r.name) || '-'} <span class="xc-time">${r.chip_time ?? '-'}</span></li>
                 `).join('');
             }
 
@@ -513,19 +513,19 @@
 
             function teamCardHtml(t, winnerName, scorersNeeded) {
                 const scorerRows = t.scorers.map((r) => `
-                    <li><span>#${r.place ?? '—'} ${escapeHtml(r.name) || '—'}</span><span class="xc-time">${r.chip_time ?? '—'}</span></li>
+                    <li><span>#${r.place ?? '-'} ${escapeHtml(r.name) || '-'}</span><span class="xc-time">${r.chip_time ?? '-'}</span></li>
                 `).join('');
                 const displacerRows = t.displacers.length ? `
                     <div class="xc-displacers-label">Displacers</div>
                     <ol class="xc-displacer-list">
-                        ${t.displacers.map((r) => `<li><span>#${r.place ?? '—'} ${escapeHtml(r.name) || '—'}</span><span class="xc-time">${r.chip_time ?? '—'}</span></li>`).join('')}
+                        ${t.displacers.map((r) => `<li><span>#${r.place ?? '-'} ${escapeHtml(r.name) || '-'}</span><span class="xc-time">${r.chip_time ?? '-'}</span></li>`).join('')}
                     </ol>
                 ` : '';
                 return `
                     <div class="xc-team ${t.name === winnerName ? 'xc-winner' : ''}">
                         <div class="xc-team-name">${escapeHtml(t.name)}</div>
-                        <div class="xc-team-score">${t.complete ? t.score : '—'}</div>
-                        ${!t.complete ? `<div class="xc-incomplete">${t.scorers.length} of ${scorersNeeded} scorers in — waiting on more finishers</div>` : ''}
+                        <div class="xc-team-score">${t.complete ? t.score : '-'}</div>
+                        ${!t.complete ? `<div class="xc-incomplete">${t.scorers.length} of ${scorersNeeded} scorers in, waiting on more finishers</div>` : ''}
                         <ol class="xc-scorer-list">${scorerRows}</ol>
                         ${displacerRows}
                     </div>
@@ -613,14 +613,14 @@
 
                 el.tbody.innerHTML = rows.map((r) => `
                     <tr>
-                        <td class="${r.place === 1 ? 'place-1' : ''}">${r.place ?? '—'}</td>
-                        <td>${r.bib ?? '—'}</td>
-                        <td>${escapeHtml(r.name) || '—'}</td>
-                        <td>${escapeHtml(r.location) || '—'}</td>
-                        <td>${r.gender ?? '—'}</td>
-                        <td>${r.age ?? '—'}</td>
-                        <td>${r.chip_time ?? '—'}</td>
-                        <td>${r.pace ?? '—'}</td>
+                        <td class="${r.place === 1 ? 'place-1' : ''}">${r.place ?? '-'}</td>
+                        <td>${r.bib ?? '-'}</td>
+                        <td>${escapeHtml(r.name) || '-'}</td>
+                        <td>${escapeHtml(r.location) || '-'}</td>
+                        <td>${r.gender ?? '-'}</td>
+                        <td>${r.age ?? '-'}</td>
+                        <td>${r.chip_time ?? '-'}</td>
+                        <td>${r.pace ?? '-'}</td>
                     </tr>
                 `).join('');
             }

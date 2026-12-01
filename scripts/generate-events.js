@@ -15,7 +15,7 @@ const SITE_URL = 'https://runstw.com';
 function stripHtml(html) {
   return (html || '')
     .replace(/<[^>]*>/g, ' ')
-    .replace(/&mdash;/g, '—')
+    .replace(/&mdash;/g, ', ')
     .replace(/&ndash;/g, '–')
     .replace(/&bull;/g, '•')
     .replace(/&nbsp;/g, ' ')
@@ -95,7 +95,7 @@ function nextOccurrenceDates(dayNum, count) {
 function buildRunOccurrenceEvents(run, pageUrl, count = 4, durationMinutes = 90) {
   if (!run.time24 || run.dayNum === null) return [];
   const image = absoluteUrl(run.image);
-  const description = stripHtml(run.about).slice(0, 300) || `${run.name} — a free weekly group run in Stillwater, OK.`;
+  const description = stripHtml(run.about).slice(0, 300) || `${run.name}, a free weekly group run in Stillwater, OK.`;
   return nextOccurrenceDates(run.dayNum, count).map((dateStr) => {
     const cancelled = (run.cancellations || []).some((c) => c.date === dateStr);
     const relocation = (run.relocations || []).find((c) => c.date === dateStr);
