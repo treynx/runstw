@@ -9,6 +9,10 @@
       "showOnHomepage": true,
       "accordions": [
         {
+          "title": "Registration Pricing",
+          "content": "<table style=\"width:100%; border-collapse: collapse;\"><tr style=\"background:#f5f5f5; border-bottom: 2px solid #ddd;\"><th style=\"padding:10px; text-align:left;\">Distance</th><th style=\"padding:10px; text-align:left;\">Fee</th></tr><tr style=\"border-bottom:1px solid #eee;\"><td style=\"padding:10px;\">5K</td><td style=\"padding:10px;\">$40</td></tr><tr style=\"border-bottom:1px solid #eee;\"><td style=\"padding:10px;\">12K</td><td style=\"padding:10px;\">$50</td></tr><tr style=\"border-bottom:1px solid #eee;\"><td style=\"padding:10px;\">12K Ruck</td><td style=\"padding:10px;\">$50</td></tr><tr style=\"border-bottom:1px solid #eee;\"><td style=\"padding:10px;\">25K</td><td style=\"padding:10px;\">$60</td></tr><tr style=\"border-bottom:1px solid #eee;\"><td style=\"padding:10px;\">25K Ruck</td><td style=\"padding:10px;\">$60</td></tr><tr style=\"border-bottom:1px solid #eee;\"><td style=\"padding:10px;\">50K</td><td style=\"padding:10px;\">$70</td></tr></table><p style=\"margin-top:10px;\">Entry fees go up on March 15, 2027. Register on UltraSignup.</p>"
+        },
+        {
           "title": "Course Description",
           "content": "<p>A variety of distances on single track winding through the pines and along the shores of Lake McMurtry, moderately difficult and suitable for beginners and seasoned trail runners alike. The course is a loop on the west side of the lake, with the longer distances adding an out-and-back to the east side. The 50K has about 2,600 feet of elevation gain.</p><ul style=\"margin-left: 20px; margin-top: 10px; margin-bottom: 15px;\"><li><strong>50K:</strong> 7:00 AM start</li><li><strong>25K:</strong> 8:00 AM start</li><li><strong>25K Ruck:</strong> 8:00 AM start, with the 25K</li><li><strong>12K:</strong> 8:00 AM start</li><li><strong>12K Ruck:</strong> 8:00 AM start, with the 12K</li><li><strong>5K:</strong> 8:30 AM start</li></ul>"
         },
