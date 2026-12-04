@@ -36,7 +36,7 @@
     <span>Loading STRR Admin&hellip;</span>
   </div>
 
-  <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+  <script src="https://unpkg.com/@sveltia/cms@^5.0.0/dist/sveltia-cms.js"></script>
   <script src="../assets/vendor/marked.min.js"></script>
   <script>
     // --- REMOVE LOADING OVERLAY ONCE THE CMS UI RENDERS ---
@@ -57,6 +57,9 @@
     // --- BRAND THEME FOR THE LIVE PREVIEW PANE ---
     // Matches the fonts/colors used on runstw.com so editors see content
     // close to how it will actually render on the site.
+    // Wrapped defensively: relies on createClass/h globals from the CMS
+    // bundle, which may differ between CMS implementations/versions.
+    try {
     CMS.registerPreviewStyle(`
       @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap');
       body { font-family: 'Montserrat', sans-serif; color: #333; line-height: 1.6; }
@@ -202,6 +205,9 @@
       }
     });
     CMS.registerPreviewTemplate('events', EventsPreview);
+    } catch (err) {
+      console.warn('Custom preview panes did not load (editing still works fine):', err);
+    }
   </script>
 </body>
 </html>
