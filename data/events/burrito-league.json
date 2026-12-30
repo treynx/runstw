@@ -1,0 +1,29 @@
+{
+  "registerButtonText": "Join Free",
+  "actionBarColor": "#d81b4f",
+  "eventDate": "2027-01-01T00:00:00.000-06:00",
+  "eventEndDate": "2027-01-31T23:59:00.000-06:00",
+  "eventInfo": "<p><strong>Burrito League is a free running and walking challenge that lasts all of January.</strong> Every city in the league picks one short loop, and you go around it as many times as you can before the month ends. Your speed doesn't count, so you can run it, walk it, or push a stroller.</p><p><strong>Location:</strong> Block 34 in downtown Stillwater (<a href='https://www.google.com/maps/dir/?api=1&amp;destination=36.112500,-97.060140' target='_blank' rel='noopener' style='color:#d81b4f; font-weight:700;'>get directions</a>)<br><strong>Loop:</strong> 0.23 miles, clockwise, starting at the southeast corner<br><strong>Dates:</strong> January 1 to 31, 2027. You can join any time in January.<br><strong>Cost:</strong> Free</p><p><img src=\"/assets/burrito-league-loop-map.jpg\" alt=\"Map of the 0.23 mile Burrito League loop around Block 34, between South Duncan Street and South Husband Street, south of West 8th Avenue\" style=\"display:block; width:100%; max-width:480px; height:auto; border-radius:5px;\"><span style=\"font-size:0.8rem; color:#666;\">Map data © OpenStreetMap contributors</span></p>",
+  "accordions": [
+    {
+      "title": "How to Join",
+      "content": "<ol style=\"margin-left: 20px; margin-top: 10px; margin-bottom: 15px;\"><li>Sign up on the <a href='https://burrito-league.com/chapters/stillwater' target='_blank' rel='noopener' style='color:#d81b4f; font-weight:700;'>Stillwater chapter page</a> and pick Stillwater as your home chapter.</li><li>Connect your watch once, or install the free companion app if you use an Apple Watch or only a phone.</li><li>Go to Block 34 and record your loops as an outdoor run, even if you walk the whole time.</li></ol><p>Your loops are counted for you after your run syncs, so you don't have to log anything.</p>"
+    },
+    {
+      "title": "Which Watches Work",
+      "content": "<ul style=\"margin-left: 20px; margin-top: 10px; margin-bottom: 15px;\"><li><strong>COROS, Polar, Suunto, Wahoo, and Amazfit</strong> connect directly on the Burrito League site.</li><li><strong>Apple Watch, Android, and phone only</strong> work through the free companion app.</li><li><strong>Garmin</strong> is not connected yet, because Burrito League is waiting on final approval from Garmin. Until Garmin is ready, carry your phone and record your loops in the free companion app.</li></ul><p>The <a href='https://burrito-league.com/works-with' target='_blank' rel='noopener' style='color:#d81b4f; font-weight:700;'>Burrito League watch page</a> has setup steps for each watch and the latest on Garmin.</p>"
+    },
+    {
+      "title": "How Loops Are Counted",
+      "content": "<p>Every full loop counts, and there is no limit on how many you can do. The standings use Burrito Miles, which are the miles you cover on the loop. About 4.4 loops around Block 34 is one Burrito Mile.</p><p style=\"margin-top: 10px;\">Treadmill runs, manual entries, and runs copied over from another app don't count. You can read the <a href='https://burrito-league.com/rules' target='_blank' rel='noopener' style='color:#d81b4f; font-weight:700;'>full rules</a> on the Burrito League site.</p>"
+    },
+    {
+      "title": "Prizes",
+      "content": "<p><strong>Overall winner:</strong> Burritos for a year from Don Pibil.</p><p style=\"margin-top: 10px;\"><strong>First to 100 miles:</strong> A race entry to the <a href='mcmurtrytrailrun.html' style='color:#d81b4f; font-weight:700;'>Lake McMurtry Trail Run</a> from Stillwater Trail and Road Runners.</p><p style=\"margin-top: 10px;\">Thank you to our local partners Don Pibil, The Mid South, Aspen Coffee, and Stonecloud Brewing.</p>"
+    }
+  ],
+  "bannerImage": "/assets/burrito-league-block34.jpg",
+  "venue": "Block 34",
+  "registerLink": "https://burrito-league.com/chapters/stillwater",
+  "eventTitle": "Stillwater Burrito League"
+}
